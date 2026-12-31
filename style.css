@@ -1,0 +1,21 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #e4e6e9; color: #000; font: 1.1rem/1.6 Georgia, serif; padding: 1.5rem; }
+.container { max-width: 900px; margin: auto; }
+a { color: #0f2247; font-weight: bold; }
+
+/* Dark blue circle around the header and every section */
+.hero, section { border: 6px solid #0f2247; border-radius: 40px; padding: 2.5rem 1.5rem; margin-bottom: 2rem; }
+.hero { max-width: 900px; margin-inline: auto; text-align: center; background: #0f2247; color: #fff; }
+.hero a { color: #fff; }
+.hero h1 { font-size: clamp(2.5rem, 9vw, 4.5rem); line-height: 1.1; }
+.subtitle { font-size: 1.4rem; margin: .5rem 0; }
+.tags { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1.25rem; }
+.tags span, .badge { border-radius: 99px; padding: .2rem 1rem; }
+.tags span { border: 2px solid #fff; }
+
+h2 { color: #0f2247; font-size: 1.8rem; }
+hr { border: 0; border-top: 4px double #0f2247; margin: .75rem 0 1.5rem; }
+.card { background: #f4f5f7; border-left: 10px solid #0f2247; border-radius: 16px; padding: 1.5rem; margin-bottom: 1.25rem; box-shadow: 6px 6px 0 #000; }
+.card:last-child { margin-bottom: 0; }
+.card-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem; margin-bottom: .75rem; }
+.badge { background: #0f2247; color: #fff; }
